@@ -18,7 +18,10 @@
     "allure:generate": "allure generate allure-results --clean -o reports/allure-report",
     "allure:open": "allure open reports/allure-report",
     "test:chrome:qa": "npm run ui-chrome:qa && npm run allure:generate && npm run allure:open",
-    "test:chrome:qa_CI": "npm run chrome-browser:qa_CI && npm run allure:generate"
+    "test:chrome:qa_CI": "npm run chrome-browser:qa_CI && npm run allure:generate",
+    "POST": "npx playwright test api/postCall.spec.js --project=chrome",
+    "PUT": "npx playwright test api/putCall.spec.js --project=chrome"
+
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
